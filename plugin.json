@@ -1,0 +1,23 @@
+{
+  "slug": "UdpMidiReceiver",
+  "name": "UDP MIDI Receiver",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "MOON",
+  "author": "Seongjoo Moon",
+  "authorEmail": "yellowmoon17171771@gmail.com",
+  "authorUrl": "https://smoon.page",
+  "pluginUrl": "",
+  "manualUrl": "https://codeberg.org/Seongjoo_Moon/UdpMidiReceiver/",
+  "sourceUrl": "https://codeberg.org/Seongjoo_Moon/UdpMidiReceiver/",
+  "donateUrl": "paypal.me/SeongjooM", 
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "UdpMidiReceiver",
+      "name": "UDP MIDI Receiver",
+      "description": "Receives MIDI-style messages via UDP and converts them into CV signals (1V/Oct, Gate, Velocity, and CC). Ideal for integrating external MIDI tools and creative coding environments.",
+      "tags": ["External", "Utility", "Controller"]
+    }
+  ]
+}
